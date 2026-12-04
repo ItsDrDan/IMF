@@ -4,8 +4,12 @@ Fun name **Sticky Molecules**. Repo and hub label: **Intermolecular Forces**. Re
 
 - **Courses:** CHEM 3A (default), CHEM 1A and CHEM 3B. Link with `?course=3A`, `?course=1A` or `?course=3B`. Topics and labs outside a course are hidden for that course. Progress is saved separately per course on the student's device.
 - **Spec:** `CONCEPT-MAP.md` in this repo. The game follows it; where it departs, the difference is listed under "Differences from the spec" below.
-- **Current file:** `index.html`, published from the working build `sticky-molecules-v25.html` (version in the file name only; working builds stay local).
+- **Current file:** `index.html`, published from the working build `sticky-molecules-v26.html` (version in the file name only; working builds stay local).
 - **Status:** live at https://itsdrdan.github.io/IMF/ since 2026-11-12. The values listed under "Values that still need Dr. Dan's review" had not been reviewed when it went live.
+
+## New in v26 (2026-12-03)
+
+- **Tour v2 and shorter tour.** The tour now runs on the shared `games/brand/tour.v2.js` (the card stays on screen inside Canvas and sits above tall parts on phones). Six steps, top to bottom: course, Sticky Sheet, tiles, modes, the empty question box (or the Hint / Show answer / Video row when a question is open), and progress. Labs and more is no longer a step.
 
 ## New in v25 (2026-12-03)
 

@@ -284,7 +284,7 @@ table.data{border-collapse:collapse;font-size:.95rem;background:#fff;width:100%}
 </style>
 <link rel="stylesheet" href="https://itsdrdan.github.io/games/brand/itsdrdan.css">
 <script src="https://itsdrdan.github.io/games/brand/chemparse.v1.js"></script><!-- shared number reading (never edited; a change is a new version) -->
-<script src="https://itsdrdan.github.io/games/brand/tour.v1.js"></script><!-- shared first-time tour (never edited; a change is a new version) -->
+<script src="https://itsdrdan.github.io/games/brand/tour.v2.js"></script><!-- shared first-time tour (never edited; a change is a new version) -->
 <style id="theme">
 /* v5 theme: matches the Study Hub / MCAT hub (soft pastel gradients, rainbow title, chunky cards with a solid bottom edge) */
 :root{--accent:#5b4fd1;--accent-d:#4a3fb8;--accent-soft:#efecfd;--edge:#3f2d8f;--bg:#f7f5fc;--line2:#d9d6ea}
@@ -3699,15 +3699,15 @@ function init() {
   if (['daily', 'challenge'].includes(m)) startRound(m); else if (m === 'lab') openLab(); else if (m === 'curve' && TOPICS.curve.courses.includes(state.course)) openHC(); else if (m === 'diagram' && TOPICS.curve.courses.includes(state.course)) openPD(); else if (m === 'cell') openCL(); else if (m === 'solutions' && ['3A', '1A'].includes(state.course)) openCG(); else if (m === 'fold' && state.course === '3B') openFL(); else if (LABS.some(x => x.url === m && x.courses.includes(state.course))) LABS.find(x => x.url === m).open(); else if (m === 'learn' || m === 'practice') setMode(m);
   if (state.ch || (!inlineLab && LABS.some(L => L.on()))) setFocus(true);   /* not for a lab that is only showing under a practice question */
   if (m) ddLabView(['play']);
-  /* first-time tour (games/brand/tour.v1.js): once per device for a new student (no answers tried in any course); never over a ?mode= deep link; 🧭 Tour replays it */
+  /* first-time tour (games/brand/tour.v2.js): once per device for a new student (no answers tried in any course); never over a ?mode= deep link; 🧭 Tour replays it */
   if (window.ddTour) ddTour.init({ id: 'imf', button: '#tourSlot', isNew: () => !COURSES.some(k => PALL[k] && (PALL[k].tried || PALL[k].xp)), auto: () => !m, steps: () => [
     ['#course', 'Pick your class first: <b>CHEM 3A</b>, <b>CHEM 1A</b> or <b>CHEM 3B</b>. It sets which topics you get.'],
-    ['#cats', '<b>Step 1:</b> tap one or more tiles to pick what you want to work on.'],
-    ['#modes', '<b>Step 2:</b> pick how to practice. <b>Learn</b> shows a worked example. <b>Practice</b> gives hints and feedback. <b>Challenge</b> and <b>Daily 5</b> are short quizzes.'],
-    ['#moreBox', 'Want to explore? <b>Labs and more</b> has free-play simulations, like the H-Bond Lab.'],
-    ['#play', 'Your question shows up here. Stuck? Tap <b>Hint</b>, then <b>Show answer</b>. <b>Video</b> plays a matching lesson.'],
     ['#sheetBtn', 'The <b>Sticky Sheet</b> (the book button at the top) has the rules and the data. Open it any time.'],
-    ['#progressSec', 'Your XP, streak, and achievements. Three right in a row with no hint masters a topic.']
+    ['#cats', '<b>Step 1:</b> tap one or more tiles to pick what you want to work on.'],
+    ['#modes', '<b>Step 2:</b> pick how to practice. <b>Learn</b> shows an example. <b>Practice</b> gives hints. <b>Challenge</b> and <b>Daily 5</b> are short quizzes.'],
+    ['#emptyBox', 'Your question shows up here once you pick a tile above.'],
+    ['#play .actions', 'Stuck? Tap <b>Hint</b>, then <b>Show answer</b>. <b>Video</b> plays a matching lesson.'],
+    ['#progressSec', 'Your XP, streak, and achievements. Three right in a row with no hint masters a topic. Saved on this device.']
   ].filter(([q]) => { const e = document.querySelector(q); return e && e.getClientRects().length; }) });
 }
 if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
