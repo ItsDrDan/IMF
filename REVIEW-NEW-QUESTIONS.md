@@ -344,9 +344,11 @@ CHEM 3A and 1A.
 - They are the same: Surface tension follows the strength of the attractions, and water’s hydrogen bonds are much stronger.
 
 
-# Seven lab questions added in v20 (not yet read by Dr. Dan)
+# Seven lab questions added in v20
 
-These go with the lab changes Dr. Dan asked for. Numbering continues from the list above.
+**Approved by Dr. Dan on 2026-12-08, with two edits:** new feedback for the "breaks into shorter pieces" choice in 39 and the "break apart into H and O atoms" choice in 42.
+
+These go with the lab changes Dr. Dan asked for. Numbering continues from the list above. The text below is the live wording, including the choices lengthened on 2026-11-17.
 
 ## Protein Fold Lab: change the temperature and watch
 
@@ -370,9 +372,9 @@ In the lab afterward: Slide to 60 °C and read the list of links beside the pict
 
 ### 39. You are going to drag the temperature from 25 °C up to 100 °C. How do you predict the shape of the chain will change?
 
-- **✓ It opens from a compact fold into a loose, stretched-out chain**: As the attractions between side chains let go, nothing holds the fold together. The backbone is the same length, and still in one piece.
-- It breaks into shorter pieces: That would need peptide bonds to break. Boiling pulls whole molecules apart from each other. No covalent bond breaks: the steam is still H₂O.
-- It curls up tighter: Heat makes every part of the chain move more, which pulls the fold apart.
+- **✓ It opens from a compact fold into a loose, floppy chain**: As the attractions between side chains let go, nothing holds the fold together. The backbone is the same length, and still in one piece.
+- It breaks into shorter pieces as the peptide bonds snap: That would need peptide bonds to break. Heating to 100 °C breaks the attractions between side chains, not the covalent bonds of the backbone, so the chain stays in one piece.
+- It curls up tighter, because heat pulls the side chains closer: Heat makes every part of the chain move more, which pulls the fold apart.
 
 In the lab afterward: Drag the slider from one end to the other and watch the dark backbone line.
 
@@ -383,7 +385,7 @@ CHEM 1A.
 ### 40. For an instant, atom 1 has extra electrons on its right side, next to atom 2. What will atom 2’s electrons do?
 
 - **✓ Shift away, to the far side of atom 2**: Electrons repel electrons. That leaves the near side of atom 2 a little positive, facing the negative side of atom 1, so the two atoms attract.
-- Shift toward atom 1: Electrons repel each other, so atom 2’s electrons are pushed away from the crowded side of atom 1.
+- Shift toward atom 1, to meet its extra electrons: Electrons repel each other, so atom 2’s electrons are pushed away from the crowded side of atom 1.
 - Nothing: atom 2 is not affected: An electron cloud is easy to push. The lopsided cloud of atom 1 pushes atom 2’s cloud the same way, and that is what makes the attraction.
 
 In the lab afterward: Tap “Flip once” several times. Each time atom 1 is lopsided, look at which way atom 2’s electrons have moved.
@@ -391,7 +393,7 @@ In the lab afterward: Tap “Flip once” several times. Each time atom 1 is lop
 ### 41. On a flip where atom 1’s electrons split exactly evenly, how strong is the pull between the two atoms at that instant?
 
 - **✓ There is no pull at that instant**: With an even split there is no temporary dipole, so nothing pushes atom 2’s electrons. The pull comes and goes as the clouds shift.
-- It is at its strongest: The pull is strongest when the cloud is most lopsided. An even split gives no dipole at all.
+- It is at its strongest, since the split is perfect: The pull is strongest when the cloud is most lopsided. An even split gives no dipole at all.
 - The same as on any other flip: The pull depends on how lopsided the cloud is at that instant, so it changes from flip to flip.
 
 In the lab afterward: Flip once at a time until you get an even split, and read “Pull this instant”.
@@ -402,18 +404,18 @@ All three courses.
 
 ### 42. The liquid water is cooled from 25 °C to −20 °C. What will the molecules do?
 
-- **✓ Lock into a regular pattern held by hydrogen bonds, and only vibrate**: Below the freezing point the molecules move too slowly to break away, so each one settles into a fixed place: a crystal.
-- Stop moving completely: Even in ice the molecules vibrate in place. They only stop sliding past each other.
-- Spread out to fill the box: That is what a gas does. Cooling brings molecules together and holds them in place.
-- Break apart into H and O atoms: Boiling pulls whole molecules apart from each other. No covalent bond breaks: the steam is still H₂O.
+- **✓ Lock into a hydrogen-bonded pattern and only vibrate**: Below the freezing point the molecules move too slowly to break away, so each one settles into a fixed place: a crystal.
+- Stop moving completely, each one frozen in a fixed spot: Even in ice the molecules vibrate in place. They only stop sliding past each other.
+- Spread out to fill the box, like a gas: That is what a gas does. Cooling brings molecules together and holds them in place.
+- Break apart into H and O atoms: Cooling never breaks covalent bonds. Each molecule stays a whole H₂O; it just settles into a fixed place in the crystal.
 
 In the lab afterward: Slide the temperature below 0 °C and watch the pattern form. Then warm it back up past 0 °C.
 
 ### 43. The liquid water is heated past 100 °C. What will you see?
 
-- **✓ The molecules spread out to fill the box, and the dashed hydrogen bonds are gone**: Above the boiling point the molecules have enough energy to escape each other. Each one is still a whole H₂O molecule.
+- **✓ The molecules spread through the box, and the hydrogen bonds are gone**: Above the boiling point the molecules have enough energy to escape each other. Each one is still a whole H₂O molecule.
 - The molecules stay in a pool at the bottom, only moving faster: That describes hot liquid water. Past the boiling point the molecules leave the pool and fill the box.
-- The molecules split into H and O atoms: Boiling pulls whole molecules apart from each other. No covalent bond breaks: the steam is still H₂O.
+- The molecules split into H and O atoms, which fill the box: Boiling pulls whole molecules apart from each other. No covalent bond breaks: the steam is still H₂O.
 
 In the lab afterward: Slide the temperature past 100 °C, then bring it back below 100 °C.
 
