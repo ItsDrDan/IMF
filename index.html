@@ -502,7 +502,7 @@ svg.cg-svg{width:100%;max-width:560px;height:auto}
 .mx-fall{animation:mxfall 1.1s cubic-bezier(.45,0,.55,1) both}.mx-two{animation:mxtwo 2.4s ease-in-out both}.mx-in{animation:mxin 1s ease-out both}.mx-fade{animation:mxfade .5s ease-out both}.mx-jig{animation:mxjig 3s ease-in-out infinite alternate}
 @media(prefers-reduced-motion:reduce){.mx-fall,.mx-two,.mx-in,.mx-fade,.mx-jig{animation:none}}
 .simq-locked #mxAsk{display:none}.mx-replay{margin-top:8px}
-.simq-inline.simq-locked .lab-lock{display:grid!important}.simq-locked .lab-side,.simq-locked fieldset,.simq-locked .lab-btns{opacity:.55}
+.simq-inline.simq-locked .lab-lock{display:grid!important;font-size:0}.simq-inline.simq-locked .lab-lock::after{content:"Answer the question above. Then this simulation unlocks.";font-size:1rem}.simq-inline.simq-locked.simq-tried .lab-lock::after{content:"Keep going on the question above. The simulation unlocks when you finish it."}.simq-locked .lab-side,.simq-locked fieldset,.simq-locked .lab-btns{opacity:.55}
 .chip .ctag{background:#e7edff;color:#3c47b8;border-radius:99px;padding:0 6px;font-size:.72rem;font-weight:800}
 .choice.right::before{content:'✓ ';font-weight:900}.choice.wrong::before{content:'✗ ';font-weight:900}
 .choice.out{opacity:.6;text-decoration:line-through}
@@ -2643,6 +2643,7 @@ function ddLog(ok, slip) {
 function wrong(slip, why) {
   const p = state.q.parts[state.pi];
   if (!state.wrong) { state.wrong = true; ddLog(false, slip); if (P.streak) { P.streak = 0; save(); renderStats(); } }
+  if (state.q.sim && inlineLab === state.q.sim.k) $(inlineLab + 'Box').classList.add('simq-tried');   /* inline sim lock: say to keep going, not "predict first" */
   setMood('oops', 2200);
   if (strict()) { state.missed.push(state.pi + 1); state.stepRes[state.pi] = { miss: true, given: givenText(p), why: why || '' }; setFeedback('bad', `<b>Not quite.</b> ${mD(why) || ''}<div class="sol">Answer: <b>${mT(p.answer)}</b>. ${mD(p.solution) || ''}</div>`); advancePart(true); return; }
   state.tries = (state.tries || 0) + 1;
@@ -3677,7 +3678,7 @@ function showSimInline(sim, locked) {
   SIM_FORCE = sim.id || '~none~'; try { L.open(); } finally { SIM_FORCE = null; }
   Object.assign(state, { ch: keep.ch, q: keep.q, learn: keep.learn }); P.modes = keep.modes; $('playTitle').textContent = keep.title; $('skipBtn').hidden = keep.skip; $('playArea').hidden = false;
   if (!locked) LAB_UNLOCK[sim.k](sim); else if (sim.k === 'mx') { mx.solvent = sim.solvent; mx.item = MIXLAB[sim.solvent].items.find(x => x.k === sim.item); mx.shown = false; mxPaint(); $('mxCaption').textContent = 'Answer the question above to drop it in.'; } inlineLab = sim.k;
-  const slot = $('simSlot'), box = $(sim.k + 'Box'); slot.innerHTML = simHead(L, sim, locked); box.classList.add('simq-inline'); box.classList.toggle('simq-locked', !!locked); box.inert = !!locked; slot.appendChild(box); slot.hidden = false;
+  const slot = $('simSlot'), box = $(sim.k + 'Box'); slot.innerHTML = simHead(L, sim, locked); box.classList.add('simq-inline'); box.classList.toggle('simq-locked', !!locked); box.classList.remove('simq-tried'); box.inert = !!locked; slot.appendChild(box); slot.hidden = false;
   renderChooser(); setVideoFor(TOPICS[state.q.topic].video);
 }
 
