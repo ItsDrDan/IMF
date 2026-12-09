@@ -4,7 +4,7 @@ ItsDrDan study game on **intermolecular forces, phase changes and colligative pr
 
 Live at https://itsdrdan.github.io/IMF/
 
-Current version: v27
+Current version: v28 (2026-12-08: OpenStax-style equations in the colligative topics, shared `games/brand/mathfmt.v1.js`)
 
 - `index.html`: the whole game (standalone; no build step). It loads the brand kit (`games/brand/itsdrdan.css`, `icons.js`, `embed.js`) and `games/track.js` for anonymous stats, and reads its art from `assets/`.
 - `?course=3A` (default), `?course=1A` or `?course=3B`. Topics and labs outside a course are hidden.
@@ -20,7 +20,7 @@ Current version: v27
 | `INSTRUCTORS.md` | Instructor notes: topics by course, labs, sources, values still to review, differences from the spec, slip catalog, how it was tested |
 | `CONCEPT-MAP.md` | The design spec the game was built from |
 | `AUDIT-2026-11-13.md` | The v16 audit: corrections, tests, scores and open questions |
-| `tools/` | Scripts that check every question generator and the answer checking (see `tools/README.md`) |
+| `tools/` | Scripts that check every question generator, the answer checking and the equation display (see `tools/README.md`) |
 | `meta.json` | Study hub card text: topic label "Intermolecular Forces", fun name "Sticky Molecules" |
 | `LICENSE` | All rights reserved |
 | `docs/img/` | Concept map and water vapor-pressure chart images |
