@@ -538,6 +538,7 @@ svg.cg-svg{width:100%;max-width:560px;height:auto}
 <script src="https://itsdrdan.github.io/games/brand/icons.js" defer></script>
 <script src="https://itsdrdan.github.io/games/brand/embed.js" defer></script>
 <script src="https://itsdrdan.github.io/games/brand/party.v1.js" defer></script>
+<script src="https://itsdrdan.github.io/games/brand/methods.v1.js" defer></script><!-- shared "How we solve it in class" method cards -->
 <script src="https://itsdrdan.github.io/games/track.js" defer></script>
 </head>
 <body><canvas id="celebrationCanvas" aria-hidden="true" hidden></canvas><div class="toasts" id="toasts" aria-live="polite"></div>
@@ -2708,6 +2709,10 @@ function runOf(t) { const r = (P.topic[t] || {}).r || []; let n = 0; for (let i 
 function mastery(t) { const s = P.topic[t]; if (!s || !s.a) return 0; const n = runOf(t); return n >= MASTER_N ? (isDue(t) ? 2 : 3) : n === MASTER_N - 1 ? 2 : 1; }
 const pips = t => { const n = Math.min(MASTER_N, runOf(t)); return `<span class="pips${isDue(t) ? ' due' : ''}" role="img" aria-label="${isDue(t) ? 'Mastered over a week ago: answer one to keep it' : `${MASTER_WORD[mastery(t)]}: ${n} of ${MASTER_N} in a row with no hint`}">${[0, 1, 2].map(i => `<i class="${i < n ? 'on' : ''}"></i>`).join('')}</span>`; };
 function tileMast(T) { const ts = tTopics(T); if (!ts.some(t => P.topic[t] && P.topic[t].a)) return ''; const m = ts.filter(t => mastery(t) === 3).length; return `<span class="tmast"><span class="tbar" aria-hidden="true"><i style="width:${Math.round(m / ts.length * 100)}%"></i></span>${m} of ${ts.length} topics mastered</span>`; }
+/* "How we solve it in class" card (shared games/brand/methods.v1.js), picked from the topic. CHEM 3A and 1A only (the 1A-only colligative topics and the 3B topics have no class card). Shown with the finished answer, never before. */
+const METHOD_OF = { concept: 'imf.vsBonds', polar: 'lewis.polarity', hbond: 'imf.hbond', simhb: 'imf.hbond', strongest: 'imf.identify', forces: 'imf.identify', iondipole: 'imf.identify', simwell: 'imf.identify', bppair: 'imf.boiling', bprank: 'imf.boiling', disp: 'imf.dispersion', simcoin: 'imf.dispersion', mixing: 'imf.mixing', simmix: 'imf.mixing', liquids: 'imf.liquids', vapor: 'imf.vapor', phasename: 'heat.phaseNames', endoexo: 'heat.phaseNames', pdiagram: 'heat.phaseNames', simpd: 'heat.phaseNames', curve: 'heat.curve', simcurve: 'heat.curve', osmosis: 'imf.osmosis', tonicity: 'imf.osmosis', simcell: 'imf.osmosis' };
+function methodId(q) { return q && OPTS.course !== '3B' ? METHOD_OF[q.topic] || '' : ''; }
+function methodCard(q) { const id = methodId(q); return id && window.ddMethod ? ddMethod.html(id) : ''; }
 function finishQuestion() {
   const q = state.q, ok = !state.wrong && !state.revealed, solo = ok && !state.helped, T = TOPICS[q.topic]; state.done = true;
   renderParts();
@@ -2729,7 +2734,7 @@ function finishQuestion() {
   else if (ok) msg = `<b>Correct, with a hint.</b> ${xpPop} ${why}<div class="mline">Get one like this with no hint and it counts toward mastery.</div>`;
   else if (strict()) msg = `<b>Done.</b> ${xpPop} ${many && state.missed.length ? `Every step has to be right for the question to count, and step ${state.missed.join(' and ')} of ${q.parts.length} was missed. ` : ''}Read the explanation above.`;
   else msg = `<b>${state.revealed ? 'Answer shown.' : 'You got there.'}</b> ${xpPop} ${state.revealed ? 'Read the explanation above.' : why}${practice ? `<div class="mline">${q.review ? 'That is two misses on this topic. A worked example may help before the next one.' : 'One like this will come back in a few questions, so you can try it again.'}</div>` : ''}`;
-  setFeedback(ok ? 'good' : 'info', msg);
+  setFeedback(ok ? 'good' : 'info', msg + methodCard(q));
   if (ok) setMood(newly || (solo && P.streak && P.streak % 5 === 0) ? 'victory' : 'correct');
   if (newly && !wasDue) confetti();
   $('exBtn').hidden = ok || !practice; $('hintBtn').disabled = $('solBtn').disabled = true;
@@ -3772,7 +3777,7 @@ function init() {
     ['#modes', 'Then pick how: <b>1 Learn</b> shows an example. <b>2 Practice</b> gives hints. <b>3 Test yourself</b>: <b>Challenge</b> and <b>Daily 5</b> are short quizzes.'],
     ['#moreBox', '<b>Labs and more</b>: free-play simulations. Predict first, then explore.'],
     ['#emptyBox', 'Your question shows up here once you pick a tile above.'],
-    ['#play .actions', 'Stuck? Tap <b>Hint</b>, then <b>Show answer</b>. <b>Video</b> plays a matching lesson. When you finish, <b>Next question →</b> shows up right under the explanation.'],
+    ['#play .actions', 'Stuck? Tap <b>Hint</b>, then <b>Show answer</b>. <b>Video</b> plays a matching lesson. When you finish, the explanation has <b>📋 How we solve it in class</b>: the steps the way Dr. Dan does them in class. <b>Next question →</b> shows up right under it.'],
     ['#skipBtn', 'Want a different question? Tap <b>Skip ↻</b>.'],
     ['#progressSec', 'Your XP, streak, and achievements. Three right in a row with no hint masters a topic. Saved on this device.']
   ].filter(([q]) => { const e = document.querySelector(q); return e && e.getClientRects().length; }) });

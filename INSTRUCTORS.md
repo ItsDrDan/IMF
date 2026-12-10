@@ -4,8 +4,12 @@ Fun name **Sticky Molecules**. Repo and hub label: **Intermolecular Forces**. Re
 
 - **Courses:** CHEM 3A (default), CHEM 1A and CHEM 3B. Link with `?course=3A`, `?course=1A` or `?course=3B`. Topics and labs outside a course are hidden for that course. Progress is saved separately per course on the student's device.
 - **Spec:** `CONCEPT-MAP.md` in this repo. The game follows it; where it departs, the difference is listed under "Differences from the spec" below.
-- **Current file:** `index.html`, published from the working build `sticky-molecules-v30.html` (version in the file name only; working builds stay local).
+- **Current file:** `index.html`, published from the working build `sticky-molecules-v31.html` (version in the file name only; working builds stay local).
 - **Status:** live at https://itsdrdan.github.io/IMF/ since 2026-11-12. The values listed under "Values that still need Dr. Dan's review" had not been reviewed when it went live.
+
+## New in v31 (2026-12-09)
+
+- **📋 How we solve it in class** (class-method alignment, step 4): every finished CHEM 3A and 1A question ends with a closed card from the shared `games/brand/methods.v1.js` with Dr. Dan's class steps for that topic (forces vs bonds, which forces, hydrogen bonding, boiling points, dispersion and polarizability, like dissolves like, surface tension and viscosity, vapor pressure, phase changes, heating curves, osmosis; polar molecules use the Lewis Studio card). It appears with the explanation after a right answer, a shown answer or a finished miss, never before. The 1A-only colligative topics and the 3B topics have no card. The tour's answer step mentions it.
 
 ## New in v30 (2026-12-09)
 
