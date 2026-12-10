@@ -4,7 +4,7 @@ ItsDrDan study game on **intermolecular forces, phase changes and colligative pr
 
 Live at https://itsdrdan.github.io/IMF/
 
-Current version: v29 (2026-12-09: class values for water: ice 2.09 / steam 2.01 J/(g·°C), ΔHvap 40.7 kJ/mol, no per-gram ΔH; heating-curve lab uses q = nΔH)
+Current version: v30 (2026-12-09: CHEM 3A gets ion–dipole, polarizability and the Electron Coin-Flip lab, and vapor pressure, with new 3A questions from the lectures)
 
 - `index.html`: the whole game (standalone; no build step). It loads the brand kit (`games/brand/itsdrdan.css`, `icons.js`, `embed.js`) and `games/track.js` for anonymous stats, and reads its art from `assets/`.
 - `?course=3A` (default), `?course=1A` or `?course=3B`. Topics and labs outside a course are hidden.
