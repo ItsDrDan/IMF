@@ -4,8 +4,12 @@ Fun name **Sticky Molecules**. Repo and hub label: **Intermolecular Forces**. Re
 
 - **Courses:** CHEM 3A (default), CHEM 1A and CHEM 3B. Link with `?course=3A`, `?course=1A` or `?course=3B`. Topics and labs outside a course are hidden for that course. Progress is saved separately per course on the student's device.
 - **Spec:** `CONCEPT-MAP.md` in this repo. The game follows it; where it departs, the difference is listed under "Differences from the spec" below.
-- **Current file:** `index.html`, published from the working build `sticky-molecules-v28.html` (version in the file name only; working builds stay local).
+- **Current file:** `index.html`, published from the working build `sticky-molecules-v29.html` (version in the file name only; working builds stay local).
 - **Status:** live at https://itsdrdan.github.io/IMF/ since 2026-11-12. The values listed under "Values that still need Dr. Dan's review" had not been reviewed when it went live.
+
+## New in v29 (2026-12-09)
+
+- **Class values (Dr. Dan's 2026-12-09 rulings).** Water specific heats are ice 2.09, liquid 4.184, steam 2.01 J/(g·°C), and ΔH<sub>vap</sub> is 40.7 kJ/mol, in the Heating Curve Lab note, its five step heats and the Sticky Sheet. The per-gram values (334.16 and 2259 J/g) are gone from the Sticky Sheet, and the lab now finds each plateau heat as q = nΔH (15.0 g ÷ 18.02 g/mol × kJ/mol), the class method.
 
 ## New in v28 (2026-12-08)
 
@@ -236,7 +240,7 @@ Each is labeled on screen as a teaching model, with its simplifications stated. 
   - §10.1: halogen boiling points (Table 10.1), pentane isomers 36, 27 and 9.5 °C, HCl 188 K vs F₂ 85 K, Example 10.3 (propane −42.1, dimethyl ether −24.8, ethanol 78.5 °C), ethane −89 °C and methylamine −6 °C.
   - §10.2: viscosities and surface tensions at 25 °C (Tables 10.2 and 10.3).
   - §10.4: water triple point 0.01 °C and 0.6 kPa, critical point 374 °C and 218 atm. OpenStax prints CO₂'s critical point as 31.1 °C and 7400 kPa; the game uses the handbook 31.0 °C and 72.9 atm. The phase-diagram model gives the stated phase for all 13 state points in the text and Examples 10.11 and 10.12.
-- **From the spec's tables (Lecture 28, Worksheet 12, MyOpenMath):** noble gas and hydrocarbon boiling points, water ΔH<sub>fus</sub> 6.02 and ΔH<sub>vap</sub> 40.70 kJ/mol, specific heats 2.06, 4.184 and 2.02 J/(g·°C), K<sub>f</sub> 1.86 and K<sub>b</sub> 0.512, hydrazine phase points, alcohol vapor pressures, water vapor pressure table, and the corrected 13.2% even-split value for 36 electrons.
+- **From the spec's tables (Lecture 28, Worksheet 12, MyOpenMath):** noble gas and hydrocarbon boiling points, water ΔH<sub>fus</sub> 6.02 and ΔH<sub>vap</sub> 40.7 kJ/mol, specific heats 2.09, 4.184 and 2.01 J/(g·°C) (class values set 2026-12-09; the spec had 40.70, 2.06 and 2.02), K<sub>f</sub> 1.86 and K<sub>b</sub> 0.512, hydrazine phase points, alcohol vapor pressures, water vapor pressure table, and the corrected 13.2% even-split value for 36 electrons.
 - **Heating curve:** the Lecture 28 example, 15.0 g of ice at −20.0 °C to steam at 145.0 °C. The five steps come to 0.62, 5.01, 6.28, 33.9 and 1.36 kJ, total 47.2 kJ.
 - **Handbook values (v17):** pentane 512 torr at 25 °C, chlorine −34 °C (OpenStax Table 10.1 prints 238 K; the game shows 239 K), CO₂ critical point 31.0 °C and 72.9 atm.
 - **Amino acid classes:** copied from Peptide Party (`ItsDrDan/aminoacids`). Cysteine is polar neutral.
@@ -267,7 +271,7 @@ These are standard values recalled from memory, not copied from a course source.
 
 ## Differences from the spec
 
-- **Heating curve is drawn not to scale**, and says so. True to scale, warming the ice is about 1% of the width. A "Where the 47.2 kJ goes" table carries the real proportions.
+- **Heating curve is drawn not to scale**, and says so. True to scale, warming the ice is about 1% of the width. A "Where the 47.1 kJ goes" table carries the real proportions.
 - **Ice is one flat slice of the lattice.** Each molecule shows 3 hydrogen bonds; the fourth is drawn as an H pointing toward the viewer, with a note.
 - **Phase diagrams use a log pressure axis** so the triple and critical points fit on one diagram. Water's leftward lean is real-scale and too slight to see; the "squeeze ice at −3 °C" prediction demonstrates it (it melts at about 401 atm).
 - **Mixing Beaker, hexane column:** pentane and water replace CH₃F and hexane, because fluoromethane's solubility in hexane could not be verified. The water column has the spec's five.
