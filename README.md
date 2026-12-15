@@ -6,6 +6,8 @@ Live at https://itsdrdan.github.io/IMF/
 
 Current version: v32 (2026-12-09: dispersion tips and hints in Dr. Dan's YouTube order: bigger molecule → more electrons → more polarizable (coin flip) → stronger dispersion, then molecular shape; v31: 📋 "How we solve it in class" method cards from the shared `games/brand/methods.v1.js` under every finished CHEM 3A and 1A answer; v30: CHEM 3A gets ion–dipole, polarizability and the Electron Coin-Flip lab, and vapor pressure, with new 3A questions from the lectures)
 
+Desktop layout (2026-12-15): Desktop layout (1100 px and wider: laptops and desktops). The topic picker runs down the left and the play card sits beside it, so a question shows on the first screen (the card starts at about 300 px instead of 800 to 1,060). Skill Check Prep, "practice missed" and ?topic= links now scroll through the shared ddView helper, so they also move the page inside Canvas. Phones and tablets are unchanged.
+
 - `index.html`: the whole game (standalone; no build step). It loads the brand kit (`games/brand/itsdrdan.css`, `icons.js`, `embed.js`) and `games/track.js` for anonymous stats, and reads its art from `assets/`.
 - `?course=3A` (default), `?course=1A` or `?course=3B`. Topics and labs outside a course are hidden.
 - 7 tiles: Spot the Forces, Boiling Point Battles, Liquids & Mixing, Phase Changes, Cells & Osmosis, Colligative Properties (1A), Biomolecules (3B). Modes: Learn, Practice, Challenge (10 mixed, no hints) and Daily 5.
