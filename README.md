@@ -4,7 +4,7 @@ ItsDrDan study game on **intermolecular forces, phase changes and colligative pr
 
 Live at https://itsdrdan.github.io/IMF/
 
-Current version: v32 (2026-12-09: dispersion tips and hints in Dr. Dan's YouTube order: bigger molecule → more electrons → more polarizable (coin flip) → stronger dispersion, then molecular shape; v31: 📋 "How we solve it in class" method cards from the shared `games/brand/methods.v1.js` under every finished CHEM 3A and 1A answer; v30: CHEM 3A gets ion–dipole, polarizability and the Electron Coin-Flip lab, and vapor pressure, with new 3A questions from the lectures)
+Current version: v33 (2026-12-16: "Shape decides it (harder)" topic for CHEM 3A and 1A: name the 3D shape, then polar or not with the reason, including expanded octets for 1A; v32: dispersion tips and hints in Dr. Dan's YouTube order: bigger molecule → more electrons → more polarizable (coin flip) → stronger dispersion, then molecular shape; v31: 📋 "How we solve it in class" method cards from the shared `games/brand/methods.v1.js` under every finished CHEM 3A and 1A answer; v30: CHEM 3A gets ion–dipole, polarizability and the Electron Coin-Flip lab, and vapor pressure, with new 3A questions from the lectures)
 
 Desktop layout (2026-12-15): Desktop layout (1100 px and wider: laptops and desktops). The topic picker runs down the left and the play card sits beside it, so a question shows on the first screen (the card starts at about 300 px instead of 800 to 1,060). Skill Check Prep, "practice missed" and ?topic= links now scroll through the shared ddView helper, so they also move the page inside Canvas. Phones and tablets are unchanged.
 
