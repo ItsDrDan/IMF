@@ -34,6 +34,8 @@ Desktop layout (2026-12-15): Desktop layout (1100 px and wider: laptops and desk
 
 Art notes are in [assets/ART-NOTES.md](assets/ART-NOTES.md).
 
+- (2026-12-30): 🎬 **Watch It Happen** button (shared `games/brand/watch.v1.js`): vapor pressure and boiling, and dissolving. The animations live in the textbook repos; edit them there.
+
 ## Still to do
 
 - Dr. Dan reviews the values listed under "Values that still need Dr. Dan's review" in `INSTRUCTORS.md`.
