@@ -2215,8 +2215,8 @@ function wrongInter(pick_, P) {
   const { a, b, kind } = P;
   if (pick_ === 'ss') return kind === 'hyd' || kind === 'salt' || kind === 'hb' ? `A disulfide bond needs two cysteines (–SH). Neither of these is cysteine.` : '';
   if (pick_ === 'salt') return `A salt bridge needs one negative side chain (Asp or Glu) and one positive one (Lys or Arg). ${kind === 'ss' ? 'Cysteine is not charged.' : kind === 'hyd' ? 'These are both nonpolar and uncharged.' : 'These are polar but not charged.'}`;
-  if (pick_ === 'hyd') return `Hydrophobic interactions happen between <b>nonpolar</b> side chains. ${kind === 'salt' ? 'These are charged.' : kind === 'ss' ? 'Cysteine is nonpolar, but two –SH groups do something stronger: they bond covalently.' : 'These are polar, with O–H or N–H groups.'}`;
-  return `Hydrogen bonding needs O–H or N–H in the side chains. ${kind === 'hyd' ? 'Every H here is on carbon.' : kind === 'ss' ? 'An S–H does not hydrogen bond the way O–H does. Two cysteines form a covalent –S–S– bond instead.' : 'These do have N–H groups, but both side chains carry a full charge, so the attraction is ionic. The best name for it is a salt bridge.'}`;
+  if (pick_ === 'hyd') return `Hydrophobic interactions happen between <b>nonpolar</b> side chains. ${kind === 'salt' ? 'These are charged.' : kind === 'ss' ? 'Cysteine is nonpolar (its S–H bond is only slightly polar), but two –SH groups do something stronger: they bond covalently.' : 'These are polar, with O–H or N–H groups.'}`;
+  return `Hydrogen bonding needs O–H or N–H in the side chains. ${kind === 'hyd' ? 'Every H here is on carbon.' : kind === 'ss' ? 'An S–H bond is only slightly polar, so it barely hydrogen bonds. Two cysteines form a covalent –S–S– bond instead.' : 'These do have N–H groups, but both side chains carry a full charge, so the attraction is ionic. The best name for it is a salt bridge.'}`;
 }
 function genSideChain() {
   if (chance(0.3)) {
